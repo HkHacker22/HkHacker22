@@ -1,0 +1,117 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/scripts/radar.py
+      - .github/workflows/profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-${{ github.ref }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Animate the contribution graph
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            generated/snake.svg?palette=github-light&color_snake=#7c3aed&color_dots=#ebedf3,#b4d3ff,#6ca4f4,#5266d3,#493599
+            generated/snake-dark.svg?palette=github-dark&color_snake=#ff79a6&color_dots=#202638,#354b78,#5477be,#7aa2f7,#7dcfff
+
+      - name: Render Tokyo Night stats
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&line_height=20&card_width=358&custom_title=GitHub%20activity
+          path: generated/activity.svg
+          token: ${{ github.token }}
+          fail_on_error: true
+
+      - name: Render Tokyo Night languages
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true&card_width=358&langs_count=6&custom_title=Languages
+          path: generated/languages.svg
+          token: ${{ github.token }}
+          fail_on_error: true
+
+      - name: Render the weekday contribution radar
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar { weeks { contributionDays { weekday contributionCount } } }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar.weeks' |
+            python3 .github/scripts/radar.py
+
+      # Only query the public contribution calendar. Keep the previous SVG if Metrics is unavailable.
+      - name: Render the isometric calendar
+        id: metrics
+        continue-on-error: true
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest
+        with:
+          user: ${{ github.repository_owner }}
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          output_action: none
+          filename: metrics.svg
+          base: ""
+          base_skip: yes
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugins_errors_fatal: yes
+          config_timezone: Asia/Kolkata
+
+      - name: Update the calendar
+        if: steps.metrics.outcome == 'success'
+        run: cp /metrics_renders/metrics.svg generated/metrics.svg
+
+      - name: Pick a new party parrot lineup
+        shell: python
+        run: |
+          from pathlib import Path
+          from random import sample
+          import re
+
+          parrots = """
+            laptop_parrot githubparrot partyparrot bouncingparrot
+            donutparrot headsetparrot hardhatparrot astronautparrot
+            dealwithitparrot opensourceparrot discoparrot parrot
+            moonwalkingparrot maracasparrot popcornparrot spinningparrot
+          """.split()
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          pattern = re.compile(r'(?<=https://cultofthepartyparrot\.com/parrots/hd/)\w+(?=\.gif")')
+          lineup = iter(sample(parrots, len(pattern.findall(text))))
+          readme.write_text(pattern.sub(lambda _: next(lineup), text), encoding="utf-8")
+
+      - name: Save the refreshed profile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md generated/*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile graphics and party parrots"
+            git push
+          fi

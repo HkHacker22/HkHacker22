@@ -45,17 +45,17 @@ I mod old games and love **FitGirl Repacks**.
 </p>
 
 <p align="center">
-  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/opensourceparrot.gif" width="6%" alt=""></a>
-  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/hardhatparrot.gif" width="6%" alt=""></a>
-  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/spinningparrot.gif" width="6%" alt=""></a>
-  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/partyparrot.gif" width="6%" alt=""></a>
-  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" width="6%" alt=""></a>
-  <a href="https://cultofthepartyparrot.com/"><img src="./images/party-furby.gif" width="6%" alt="Party Furby dancing with the parrots"></a>
   <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/donutparrot.gif" width="6%" alt=""></a>
+  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/dealwithitparrot.gif" width="6%" alt=""></a>
   <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/moonwalkingparrot.gif" width="6%" alt=""></a>
-  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/discoparrot.gif" width="6%" alt=""></a>
   <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/parrot.gif" width="6%" alt=""></a>
-  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/popcornparrot.gif" width="6%" alt=""></a>
+  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/spinningparrot.gif" width="6%" alt=""></a>
+  <a href="https://cultofthepartyparrot.com/"><img src="./images/party-furby.gif" width="6%" alt="Party Furby dancing with the parrots"></a>
+  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/opensourceparrot.gif" width="6%" alt=""></a>
+  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/headsetparrot.gif" width="6%" alt=""></a>
+  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/astronautparrot.gif" width="6%" alt=""></a>
+  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/partyparrot.gif" width="6%" alt=""></a>
+  <a href="https://cultofthepartyparrot.com/"><img src="https://cultofthepartyparrot.com/parrots/hd/discoparrot.gif" width="6%" alt=""></a>
 </p>
 
 <p align="center">

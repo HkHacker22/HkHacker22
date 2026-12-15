@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="264" viewBox="0 0 520 264" role="img">
   <title>Contribution radar</title>
-  <desc>GitHub contributions over the past year. Monday 32, Tuesday 59, Wednesday 17, Thursday 14, Friday 10, Saturday 6, Sunday 28. Scale from 0 to 60.</desc>
+  <desc>GitHub contributions over the past year. Monday 32, Tuesday 60, Wednesday 17, Thursday 14, Friday 10, Saturday 6, Sunday 28. Scale from 0 to 60.</desc>
   <defs>
     <linearGradient id="area" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#7dcfff" stop-opacity=".6"/>
@@ -18,7 +18,7 @@
   <text x="24" y="61">Past 12 months</text>
   <text x="24" y="149">Busiest weekday</text>
   <text class="peak" x="24" y="179">Tuesday</text>
-  <text x="24" y="203">59 contributions</text>
+  <text x="24" y="203">60 contributions</text>
   <g stroke="#394260" fill="none">
     <polygon points="340.0,114.8 357.4,123.1 361.7,142.0 349.7,157.0 330.3,157.0 318.3,142.0 322.6,123.1"/>
     <polygon points="340.0,92.5 374.8,109.3 383.4,146.9 359.3,177.1 320.7,177.1 296.6,146.9 305.2,109.3"/>
@@ -32,11 +32,11 @@
     <path d="M340 137 L253.2 156.8"/>
     <path d="M340 137 L270.4 81.5"/>
   </g>
-  <polygon points="340.0,89.5 408.4,82.4 364.6,142.6 349.0,155.7 333.6,150.4 331.3,139.0 307.5,111.1" fill="url(#area)" stroke="#7dcfff" stroke-width="2"/>
+  <polygon points="340.0,89.5 409.6,81.5 364.6,142.6 349.0,155.7 333.6,150.4 331.3,139.0 307.5,111.1" fill="url(#area)" stroke="#7dcfff" stroke-width="2"/>
   <circle cx="340.0" cy="89.5" r="4" fill="#7dcfff" stroke="#1a1b27"/>
   <text x="340.0" y="36.0" text-anchor="middle">Mon <tspan class="value">32</tspan></text>
-  <circle cx="408.4" cy="82.4" r="4" fill="#bb9af7" stroke="#1a1b27"/>
-  <text x="422.9" y="75.9" text-anchor="start">Tue <tspan class="value">59</tspan></text>
+  <circle cx="409.6" cy="81.5" r="4" fill="#bb9af7" stroke="#1a1b27"/>
+  <text x="422.9" y="75.9" text-anchor="start">Tue <tspan class="value">60</tspan></text>
   <circle cx="364.6" cy="142.6" r="4" fill="#7dcfff" stroke="#1a1b27"/>
   <text x="443.3" y="165.6" text-anchor="start">Wed <tspan class="value">17</tspan></text>
   <circle cx="349.0" cy="155.7" r="4" fill="#7dcfff" stroke="#1a1b27"/>

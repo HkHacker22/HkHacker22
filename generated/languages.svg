@@ -1,4 +1,5 @@
-<svg
+
+      <svg
         width="358"
         height="165"
         viewBox="0 0 358 165"
@@ -19,7 +20,7 @@
             /* Selector detects Firefox */
             .header { font-size: 15.5px; }
           }
-
+          
     @keyframes slideInAnimation {
       from {
         width: 0;
@@ -58,9 +59,11 @@
     .lang-progress{
       animation: growWidthAnimation 0.6s ease-in-out forwards;
     }
+    .progress-background { fill: #ddd; }
+    
+          
 
-
-
+          
       /* Animations */
       @keyframes scaleInAnimation {
         from {
@@ -78,14 +81,20 @@
           opacity: 1;
         }
       }
-
-
+    
+          
         </style>
 
-
+        
+        <defs>
+          
+          
+        </defs>
+        
 
         <rect
           data-testid="card-bg"
+          class="card-bg"
           x="0.5"
           y="0.5"
           rx="4.5"
@@ -96,7 +105,7 @@
           stroke-opacity="0"
         />
 
-
+        
       <g
         data-testid="card-title"
         transform="translate(25, 35)"
@@ -110,20 +119,20 @@
       >Languages</text>
     </g>
       </g>
-
+    
 
         <g
           data-testid="main-card-body"
           transform="translate(0, 55)"
         >
-
+          
     <svg data-testid="lang-items" x="25">
-
-
+      
+  
       <mask id="rect-mask">
           <rect x="0" y="0" width="308" height="8" fill="white" rx="5"/>
         </mask>
-
+        
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
@@ -133,7 +142,7 @@
           height="8"
           fill="#f1e05a"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
@@ -143,7 +152,7 @@
           height="8"
           fill="#3572A5"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
@@ -153,7 +162,7 @@
           height="8"
           fill="#e34c26"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
@@ -163,7 +172,7 @@
           height="8"
           fill="#663399"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
@@ -173,7 +182,7 @@
           height="8"
           fill="#3178c6"
         />
-
+      
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
@@ -183,8 +192,8 @@
           height="8"
           fill="#89e051"
         />
-
-
+      
+      
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
@@ -230,8 +239,9 @@
     </g>
   </g></g>
     </g>
-
+  
     </svg>
-
+  
         </g>
       </svg>
+    

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="264" viewBox="0 0 520 264" role="img">
   <title>Contribution radar</title>
-  <desc>GitHub contributions over the past year. Monday 44, Tuesday 68, Wednesday 26, Thursday 19, Friday 17, Saturday 13, Sunday 34. Scale from 0 to 68.</desc>
+  <desc>GitHub contributions over the past year. Monday 42, Tuesday 69, Wednesday 33, Thursday 19, Friday 17, Saturday 13, Sunday 34. Scale from 0 to 72.</desc>
   <defs>
     <linearGradient id="area" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#7dcfff" stop-opacity=".6"/>
@@ -18,7 +18,7 @@
   <text x="24" y="61">Past 12 months</text>
   <text x="24" y="149">Busiest weekday</text>
   <text class="peak" x="24" y="179">Tuesday</text>
-  <text x="24" y="203">68 contributions</text>
+  <text x="24" y="203">69 contributions</text>
   <g stroke="#394260" fill="none">
     <polygon points="340.0,114.8 357.4,123.1 361.7,142.0 349.7,157.0 330.3,157.0 318.3,142.0 322.6,123.1"/>
     <polygon points="340.0,92.5 374.8,109.3 383.4,146.9 359.3,177.1 320.7,177.1 296.6,146.9 305.2,109.3"/>
@@ -32,19 +32,19 @@
     <path d="M340 137 L253.2 156.8"/>
     <path d="M340 137 L270.4 81.5"/>
   </g>
-  <polygon points="340.0,79.4 409.6,81.5 373.2,144.6 350.8,159.4 330.3,157.0 323.4,140.8 305.2,109.3" fill="url(#area)" stroke="#7dcfff" stroke-width="2"/>
-  <circle cx="340.0" cy="79.4" r="4" fill="#7dcfff" stroke="#1a1b27"/>
-  <text x="340.0" y="36.0" text-anchor="middle">Mon <tspan class="value">44</tspan></text>
-  <circle cx="409.6" cy="81.5" r="4" fill="#bb9af7" stroke="#1a1b27"/>
-  <text x="422.9" y="75.9" text-anchor="start">Tue <tspan class="value">68</tspan></text>
-  <circle cx="373.2" cy="144.6" r="4" fill="#7dcfff" stroke="#1a1b27"/>
-  <text x="443.3" y="165.6" text-anchor="start">Wed <tspan class="value">26</tspan></text>
-  <circle cx="350.8" cy="159.4" r="4" fill="#7dcfff" stroke="#1a1b27"/>
+  <polygon points="340.0,85.1 406.7,83.8 379.8,146.1 350.2,158.2 330.9,155.9 324.3,140.6 307.1,110.8" fill="url(#area)" stroke="#7dcfff" stroke-width="2"/>
+  <circle cx="340.0" cy="85.1" r="4" fill="#7dcfff" stroke="#1a1b27"/>
+  <text x="340.0" y="36.0" text-anchor="middle">Mon <tspan class="value">42</tspan></text>
+  <circle cx="406.7" cy="83.8" r="4" fill="#bb9af7" stroke="#1a1b27"/>
+  <text x="422.9" y="75.9" text-anchor="start">Tue <tspan class="value">69</tspan></text>
+  <circle cx="379.8" cy="146.1" r="4" fill="#7dcfff" stroke="#1a1b27"/>
+  <text x="443.3" y="165.6" text-anchor="start">Wed <tspan class="value">33</tspan></text>
+  <circle cx="350.2" cy="158.2" r="4" fill="#7dcfff" stroke="#1a1b27"/>
   <text x="386.0" y="237.5" text-anchor="start">Thu <tspan class="value">19</tspan></text>
-  <circle cx="330.3" cy="157.0" r="4" fill="#7dcfff" stroke="#1a1b27"/>
+  <circle cx="330.9" cy="155.9" r="4" fill="#7dcfff" stroke="#1a1b27"/>
   <text x="294.0" y="237.5" text-anchor="end">Fri <tspan class="value">17</tspan></text>
-  <circle cx="323.4" cy="140.8" r="4" fill="#7dcfff" stroke="#1a1b27"/>
+  <circle cx="324.3" cy="140.6" r="4" fill="#7dcfff" stroke="#1a1b27"/>
   <text x="236.7" y="165.6" text-anchor="end">Sat <tspan class="value">13</tspan></text>
-  <circle cx="305.2" cy="109.3" r="4" fill="#7dcfff" stroke="#1a1b27"/>
+  <circle cx="307.1" cy="110.8" r="4" fill="#7dcfff" stroke="#1a1b27"/>
   <text x="257.1" y="75.9" text-anchor="end">Sun <tspan class="value">34</tspan></text>
 </svg>
